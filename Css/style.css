@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+.encabezado {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.encabezado p {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.contenedor {
+  max-width: 1050px;
+  margin: 24px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.resumen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tarjeta {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tarjeta span {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.tarjeta strong {
+  font-size: 1.5rem;
+}
+
+.positivo {
+  color: #15803d;
+}
+
+.negativo {
+  color: #b91c1c;
+}
+
+.panel {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.panel h2 {
+  margin-bottom: 14px;
+  font-size: 1.2rem;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label {
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+input,
+select {
+  padding: 9px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.btn {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.btn.primario {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  width: 100%;
+}
+
+.btn.secundario {
+  background-color: #e2e8f0;
+  color: #1f2937;
+}
+
+.btn.editar {
+  background-color: #fef3c7;
+  color: #92400e;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+}
+
+.btn.eliminar {
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+}
+
+.mensaje {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  min-height: 20px;
+}
+
+.barra-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+}
+
+th {
+  background-color: #f8fafc;
+}
+
+.acciones-fila {
+  display: flex;
+  gap: 6px;
+}

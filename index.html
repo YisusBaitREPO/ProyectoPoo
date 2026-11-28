@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/Css/style.css">
+</head>
+
+    <body>
+  <header class="encabezado">
+    <h1>Control de Gastos Personales</h1>
+    <p>Registra tus ingresos y gastos, filtra por tipo o categoría y revisa tu saldo disponible.</p>
+  </header>
+
+  <main class="contenedor">
+    <!-- Resumen de saldo -->
+    <section class="resumen">
+      <div class="tarjeta">
+        <span>Total Ingresos</span>
+        <strong id="total-ingresos" class="positivo">S/ 0.00</strong>
+      </div>
+      <div class="tarjeta">
+        <span>Total Gastos</span>
+        <strong id="total-gastos" class="negativo">S/ 0.00</strong>
+      </div>
+      <div class="tarjeta">
+        <span>Saldo Actual</span>
+        <strong id="saldo-actual">S/ 0.00</strong>
+      </div>
+    </section>
+
+    <!-- Formulario para registrar movimiento -->
+    <section class="panel">
+      <h2>Nuevo movimiento</h2>
+      <form id="form-movimiento" class="formulario">
+        <div class="campo">
+          <label for="tipo">Tipo</label>
+          <select id="tipo" required>
+            <option value="gasto">Gasto</option>
+            <option value="ingreso">Ingreso</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="categoria">Categoría</label>
+          <select id="categoria" required></select>
+        </div>
+
+        <div class="campo">
+          <label for="monto">Monto (S/)</label>
+          <input type="number" id="monto" step="0.01" min="0.01" placeholder="Ej. 25.50" required />
+        </div>
+
+        <div class="campo">
+          <label for="descripcion">Descripción</label>
+          <input type="text" id="descripcion" placeholder="Ej. Almuerzo o sueldo" required />
+        </div>
+
+        <div class="campo" id="campo-extra">
+          <label for="extra">Medio de pago / Fuente</label>
+          <input type="text" id="extra" placeholder="Ej. Yape, efectivo, salario" />
+        </div>
+
+        <div class="acciones-form">
+          <button type="submit" class="btn primario">Guardar movimiento</button>
+        </div>
+      </form>
+      <p id="mensaje" class="mensaje" aria-live="polite"></p>
+    </section>
+
+    <!-- Filtros y búsqueda -->
+    <section class="panel">
+      <h2>Movimientos registrados</h2>
+      <div class="barra-filtros">
+        <select id="filtro-tipo">
+          <option value="todos">Todos los tipos</option>
+          <option value="ingreso">Solo ingresos</option>
+          <option value="gasto">Solo gastos</option>
+        </select>
+
+        <select id="filtro-categoria">
+          <option value="todas">Todas las categorías</option>
+        </select>
+
+        <input type="text" id="buscar-codigo" placeholder="Buscar por código (ej. MOV-1)..." />
+        <button type="button" id="btn-limpiar-filtros" class="btn secundario">Limpiar</button>
+      </div>
+
+      <div class="tabla-contenedor">
+        <table>
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Tipo</th>
+              <th>Categoría</th>
+              <th>Descripción</th>
+              <th>Detalle</th>
+              <th>Fecha</th>
+              <th>Monto</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-movimientos"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>
